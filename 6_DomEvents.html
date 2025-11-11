@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="handleClick()">Click Here</button>
+
+    <button id="clickBtn">Double click on me</button>
+
+    <button oncontextmenu="rightClick()">Right Click on me</button>
+
+    <script>
+      function handleClick() {
+        alert("Button was clicked");
+      }
+
+      let clickBtn = document.getElementById("clickBtn");
+      clickBtn.addEventListener("dblclick", function () {
+        alert("Double click event fired");
+      });
+
+      function rightClick() {
+        alert("Right click event fired");
+      }
+    </script>
+  </body>
+</html>
+<!-- 
+Dom events: 
+Dom event list
+
+how to add events in elements
+i. inline - onclick, ondblclick, oncontextmenu, oninput - no need to target element
+ii. inside script - target element, addEventListener("click",callbackfunction)
+// higher order function -> addEventListener(),map(),filter(),reducer()
+// callback function: function inside arguemnets, no need to call callback function
+-->

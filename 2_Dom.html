@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="myDiv">
+      <h2>This is a header of the page</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor
+        distinctio amet odio blanditiis maxime earum at illum dolore, omnis
+        harum?
+      </p>
+      <!-- <h3>This is the footer of the page</h3> -->
+      <!-- <h3></h3> -->
+    </div>
+
+    <hr />
+    <ul id="myUl">
+      <li>Html</li>
+      <li>Css</li>
+      <li>Js</li>
+      <!-- <li>React</li> -->
+    </ul>
+
+    <hr />
+    <table border="" id="myTable">
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <!-- <th>City</th> -->
+      </tr>
+      <tr>
+        <td>John</td>
+        <td>24</td>
+      </tr>
+      <!-- <tr>
+        <td>Alice</td>
+        <td>25</td>
+      </tr> -->
+    </table>
+
+    <script>
+      let heading = document.createElement("h3");
+      console.log(heading);
+      heading.textContent = "This is the footer of the page";
+      let myDiv = document.getElementById("myDiv");
+      myDiv.appendChild(heading);
+      
+
+      //   ----------------------------------------------------------------------------------------  //
+
+      let list = document.createElement("li");
+      
+      list.textContent = "React";
+      console.log(list);
+      let myUl = document.getElementById("myUl");
+        myUl.appendChild(list);
+   
+      //   ---------------------------------------------------------------------------------------- //
+
+      let myTable = document.getElementById("myTable");
+      let row = document.createElement("tr");
+      console.log(row);
+      let td1 = document.createElement("td");
+      td1.textContent = "Alice";
+      let td2 = document.createElement("td");
+      td2.textContent = 25;
+      row.appendChild(td1);
+      row.appendChild(td2);
+      myTable.appendChild(row);
+    </script>
+  </body>
+</html>
+<!-- 
+to create element -> document.createElement("element")
+to add content -> textContent = ""
+to add that element with content -> div.appendChild(heading)
+this appendChild method will add in last index
+
+-->
